@@ -1,0 +1,11 @@
+(executable
+ (public_name bin2)
+ (package bin2)
+ (name main)
+ (libraries installme))
+
+(install
+ (section share_root)
+ (package bin2)
+ (dirs
+  (foo/share as .)))
